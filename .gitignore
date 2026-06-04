@@ -1,0 +1,12 @@
+# Personal notes — your own memories never get committed
+notes/*.md
+!notes/.gitkeep
+
+# macOS
+.DS_Store
+
+# Editor cruft
+*.swp
+*~
+.idea/
+.vscode/
