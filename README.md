@@ -20,6 +20,10 @@ review them later.
 
 ## Install
 
+There are two ways in, depending on how you like to trigger it.
+
+### Option A — slash commands (`/notes:create`, typed)
+
 Clone the repo, then run the installer:
 
 ```bash
@@ -34,6 +38,19 @@ gives you the global `/notes:*` namespace in every project. Edit the files in
 
 > Cloning somewhere other than `~/code/claude-memory-notes`? The installer will
 > tell you to set `CLAUDE_NOTES_DIR` so the commands know where your notes live.
+
+### Option B — skill (model-invoked, via `npx skills`)
+
+No clone needed. Installs the root `SKILL.md` globally so Claude captures notes
+when you ask in plain language ("save this as a note", "anota esse débito"):
+
+```bash
+npx skills add thadeu/claude-memory-notes -g
+```
+
+Both options write to the same place, so you can use either or both. The slash
+commands give you the typed `/notes:*` namespace; the skill is triggered by
+natural language.
 
 ## Where notes are stored
 
